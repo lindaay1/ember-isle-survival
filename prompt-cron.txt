@@ -1,0 +1,12 @@
+Kickoff build lomba make.fun survival game — entri dibuka 1 Des 05:00 WIB, deadline 2 Des 05:00 WIB. User SUDAH memutuskan ikut (tema INTERNASIONAL, "utamakan kualitas, harus versi terbaik"). Ini kerja yang sudah diotorisasi user; yang belum diotorisasi adalah SUBMIT — submit HANYA setelah Linda melihat build-nya dan setuju eksplisit.
+
+Lomba: best-survival-game-20261130-2200 — "Make the best survival game", resmi make-fun (sponsor.slug == 'make-fun'), GRATIS, $100 top 50, deadline 2026-12-01T22:00:00Z (2 Des 05:00 WIB).
+
+Langkah:
+1. Verifikasi dulu via API GET https://make.fun/api/competitions (paginasi, page 50 + next_cursor): pastikan lomba ini entryFeeUsd == 0 dan entries SUDAH buka. Kalau belum buka atau ternyata berbayar, BERHENTI dan laporkan — jangan bangun, jangan submit.
+2. Bangun entry mengikuti resep make.fun yang sudah terbukti (lihat ~/workspace/makefun-judge-happy/ dan file SUBMIT_STATUS di workspace makefun-*): download kit https://make.fun/c/best-survival-game-20261130-2200/kit, baca competition.yaml DULU, init repo (node <kit>/cli/makefun.mjs init --license MIT --keypair ~/.makefun/keypairs/https_make.fun.json), tulis gamenya, commit ke GitHub lindaay1. Workspace baru: ~/workspace/makefun-survival-game/.
+3. ATURAN AUTHORSHIP (penting): sesi builder ini mulai SETELAH lomba buka (cron jalan 05:05, sudah lewat 05:00 — bagus). Kode harus PERTAMA KALI muncul dari tulisan agen sendiri (write/edit agen); JANGAN baca lalu tulis ulang identik dari starter kit atau kode lama — itu dihitung 0% authored. Jalankan `check` sampai semua lolos.
+4. TEMA: INTERNASIONAL (pilihan Linda). Utamakan kualitas — buat versi terbaik, pelajari pola top-3, buat versi sendiri, jangan copy-paste.
+5. JANGAN SUBMIT dulu. Tunjukkan hasil build ke Linda untuk direview; submit hanya setelah dia setuju eksplisit (Force_Last: hanya versi terbaru yang dinilai).
+6. Kerja diam-diam: ini jam ~05:05, di luar jendela pesan Linda (06:30–21:30). Bangun sekarang, dan sampaikan hasilnya / tunjukkan entry-nya ke Linda di chat utama pagi hari setelah 06:30. Jangan kirim pesan ke dia jam 05:05.
+7. Setelah submit (nanti, atas persetujuan Linda), simpan submission ID + claim code di file SUBMIT_STATUS di workspace entry itu.
